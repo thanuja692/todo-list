@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+
+  <style>
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  width: 350px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+}
+
+.input-box {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.add-btn {
+  background: #667eea;
+  color: white;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f7f7f7;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+/* 🔥 text */
+.task-text {
+  flex: 1;
+  font-size: 15px;
+}
+
+/* completed */
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+/* 🔥 button group */
+.btn-group {
+  display: flex;
+  gap: 8px;
+}
+
+/* buttons */
+button {
+  border: none;
+  border-radius: 6px;
+  padding: 5px 8px;
+  cursor: pointer;
+}
+
+.complete-btn {
+  background: #38a169;
+  color: white;
+}
+
+.delete-btn {
+  background: #e53e3e;
+  color: white;
+}
+
+/* hover effect */
+.complete-btn:hover {
+  background: #2f855a;
+}
+
+.delete-btn:hover {
+  background: #c53030;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <h2>✨ My To-Do List</h2>
+
+  <div class="input-box">
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <button class="add-btn" onclick="addTask()">Add</button>
+  </div>
+
+  <ul id="taskList"></ul>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
